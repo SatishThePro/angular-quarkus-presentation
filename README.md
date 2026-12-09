@@ -35,8 +35,7 @@ Explain the end-to-end HTTP and REST contract, design a layered Quarkus backend 
 
 ## Timing
 
-The deck contains 6,171 narration words. At roughly 140 words/minute the estimated spoken duration is 44:05; actual recording length must be checked and be at least 40 minutes. Every narrated slide contains speaker notes. The script is a rehearsal aid; review accuracy and adjust delivery before recording.
-
+The deck contains 6,171 narration words. At roughly 140 words/minute the estimated spoken duration is 44:05; actual recording length must be checked and be at least 40 minutes. Every narrated slide contains speaker notes.
 ## Example architecture
 
 ```text
@@ -81,13 +80,3 @@ The task manager illustrates CRUD, a task/category relationship, validation, API
 - [Quarkus CORS](https://quarkus.io/guides/security-cors)
 - [PostgreSQL constraints](https://www.postgresql.org/docs/current/ddl-constraints.html)
 - [MDN CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)
-
-## Before submission
-
-1. Review the presentation and speaker notes together.
-2. Record the full presentation with narration; verify duration and consistency with notes.
-3. Upload the recording to YouTube (unlisted is acceptable).
-4. Fill in the real recording and repository links; each student publishes a complete copy on their own course account.
-5. Individually submit the repository, YouTube and editable PPTX links in Platon. Check lecturer access.
-
-AI-assisted slide and narration preparation; the students are responsible for reviewing accuracy and for the final presentation.
