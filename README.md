@@ -11,15 +11,16 @@
 | Aayrish Sandhu | 78986 | 1–18 | REST contract, Quarkus, CDI, validation, PostgreSQL, testing and deployment |
 | Satish Thakur | 78985 | 19–37 | Angular components, services, routing, forms, HTTP, observables, integration, testing and deployment |
 
-Review the contributions against the actual work before publishing.
 
 ## Materials and submission links
 
-- Your own GitHub repository: **REPLACE WITH YOUR OWN REPOSITORY URL**
-- Shared YouTube recording: **REPLACE WITH THE ACTUAL VIDEO URL AFTER UPLOAD**
-- Editable PowerPoint: [presentation.pptx](presentation.pptx) — replace/add direct GitHub file URL for Platon.
-- Narration: [narration.md](narration.md)
-- Optional viewing PDF: [presentation.pdf](presentation.pdf)
+## Materials and submission links
+
+- [GitHub repository](https://github.com/SatishThePro/angular-quarkus-presentation)
+- [YouTube presentation recording](https://youtu.be/ebUJM9T6DC8)
+- [Editable PowerPoint presentation](https://github.com/SatishThePro/angular-quarkus-presentation/blob/main/presentation.pptx)
+- [Narration script](narration.md)
+- [Presentation PDF](presentation.pdf)
 
 ## Learning objectives
 
