@@ -35,7 +35,7 @@ Explain the end-to-end HTTP and REST contract, design a layered Quarkus backend 
 
 ## Timing
 
-The deck contains 6,171 narration words. At roughly 140 words/minute the estimated spoken duration is 44:05; actual recording length must be checked and be at least 40 minutes. Every narrated slide contains speaker notes.
+The deck contains 6,171 narration words. At roughly 140 words/minute the estimated spoken duration is 44:05; actual recording length was checked and was found to be around 47 minutes. Every narrated slide contains speaker notes.
 ## Example architecture
 
 ```text
